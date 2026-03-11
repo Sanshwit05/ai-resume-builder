@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Resume Builder</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>AI Resume Builder</h1>
+
+<p>Create a professional resume in seconds</p>
+
+<form action="/generate_resume" method="POST">
+
+<input name="name" placeholder="Full Name" required>
+
+<input name="email" placeholder="Email Address" required>
+
+<textarea name="education" placeholder="Education"></textarea>
+
+<textarea name="skills" placeholder="Skills"></textarea>
+
+<textarea name="projects" placeholder="Projects"></textarea>
+
+<button type="submit">Generate Resume</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
